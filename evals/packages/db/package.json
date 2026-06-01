@@ -32,6 +32,6 @@
 		"@evals/typescript-config": "workspace:^",
 		"drizzle-kit": "^0.31.0",
 		"execa": "^9.5.2",
-		"vitest": "^3.0.9"
+		"vitest": "^4.1.0"
 	}
 }
